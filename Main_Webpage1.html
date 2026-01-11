@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Reducing plastic waste</title>
+<link rel="icon" type="image/png" href="lenlogo.png">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  
+}
+
+.img{
+margin-left: auto;
+margin-right:auto;
+
+}
+
+/* Style the header */
+.header {
+  padding: 70px;
+  text-align: center;
+  background:#e8f2fa;
+  color: black;
+  display : flex;
+  font-family: "Times New Roman", serif;
+}
+
+/* Increase the font size of the h1 element */
+.header h1 {
+  font-size: 40px;
+  color: green;
+  display : flex;
+  font-family: "Times New Roman", serif;
+}
+
+
+/* Style the top navigation bar */
+.navbar {
+  overflow: hidden;
+  background-color:#b5d4f1;
+}
+
+/* Style the navigation bar links */
+.navbar a {
+  float: left;
+  display: block;
+  color: black;
+  text-align: center;
+  padding: 14px 20px;
+  text-decoration:none;
+  font-family:"Times New Roman"
+  font-size : 30px;
+}
+
+/* Right-aligned link */
+.navbar a.right {
+  float: right;
+}
+
+/* Change color on hover */
+.navbar a:hover {
+  background-color:#ddd;
+  color: black;
+}
+
+/* Column container */
+.row {  
+  display: flex;
+  flex-wrap: wrap;
+}
+
+/* Create two unequal columns that sits next to each other */
+/* Sidebar/left column */
+.side {
+  flex: 30%;
+  background-color: #f1f1f1;
+  padding: 20px;
+}
+
+/* Main column */
+.main {   
+  flex: 70%;
+  background-color: white;
+  padding: 20px;
+  color: #363f48;
+
+
+}
+
+/* Responsive layout - when the screen is less than 700px wide, make the two columns stack on top of each other instead of next to each other */
+@media screen and (max-width: 700px) {
+  .row {   
+    flex-direction: column;
+  }
+}
+
+/* Responsive layout - when the screen is less than 400px wide, make the navigation links stack on top of each other instead of next to each other */
+@media screen and (max-width: 400px) {
+  .navbar a {
+    float: none;
+    width:100%;
+  }
+}
+.login-form {
+    background: white;
+    padding: 20px;
+    width: 300px;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.login-form input {
+    width: 100%;
+    padding: 8px;
+    margin: 8px 0;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    cursor: pointer;
+}
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+.page-container {
+    min-height: 10vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.content {
+    flex: 1; /* pushes footer to bottom */
+    padding: 20px;
+}
+
+.footer {
+    background-color: #111;
+    color: white;
+    text-align: center;
+    padding: 30px 0;
+	background-color:#b5d4f1;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    text-align: center;
+}
+
+.stats-table {
+    margin: 30px auto;
+    border-collapse: collapse;
+    width: 80%;
+    background: white;
+}
+
+.stats-table th, 
+.stats-table td {
+    padding: 12px;
+    border: 1px solid #ddd;
+}
+
+.stats-table th {
+    background-color: #2e7d32;
+    color: white;
+}
+
+.stats-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.stats-table tr:hover {
+    background-color: #e8f5e9;
+}
+
+</style>
+</head>
+
+<body>
+
+<div style="background:#b5d4f1;padding:5px">
+<img src="lenlogo.png" height="200" width="200">
+  <h4 style="text-align:center" font="White"></h4>
+</div>
+
+<div class="header">
+<h1></h1>
+
+<h1 style="background-image" font="White"></h1>
+
+<p style="font-size: 30px;"> Welcome to the website, a website dedicated to reducing plastic pollution by promoting recycling and recovery of plastic waste. The organization focuses on empowering waste collectors and creating a circular economy. They offer resources and information on how to reduce plastic waste and support efforts to manage and dispose of plastic waste effectively.</p>
+</div>
+
+<div class="navbar">
+  <a href="#">Home</a>
+  <a href="#">Statistics</a>
+  <a href="#">Learn</a>
+  <a href="#">Survey</a>
+   <a href="#">Search</a>
+  <a href="#">Contact</a>
+  <a href="#">Sign in</a>
+  
+</div>
+
+<div class="row">
+  <div class="side">
+    <h2> Learn more: Marine Pollution</h2>
+	<img src="sea.webp" height="300" width="500">
+    <h5></h5>
+	<img src="photo.jpg" height="300" width="500">
+	<img src="ben.webp" height="300" width="500">
+	<div class="fakeimg" style="height:200px;">
+	
+	</div>
+	
+		<p></p>
+		<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Plastic Waste Survey</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+            padding: 20px;
+        }
+        .survey {
+            background: white;
+            padding: 20px;
+            max-width: 600px;
+            border-radius: 10px;
+        }
+        h1 {
+            color: #2e7d32;
+        }
+        label {
+            font-weight: bold;
+        }
+        button {
+            background: #2e7d32;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<div class="survey">
+<h1>Plastic Waste Awareness Survey</h1>
+<p>Please answer all questions honestly.</p>
+
+<form>
+
+
+
+</form>
+</div>
+
+</body>
+</html>
+		
+		<h3>REGISTATION</h3>
+		
+		
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <form class="login-form" onsubmit="return loginUser()">
+        <h2>Login</h2>
+
+        <label>Username</label>
+        <input type="text" id="username" required>
+
+        <label>Password</label>
+        <input type="password" id="password" required>
+
+        <button type="submit">Login</button>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>
+		<h4></h4>
+    
+	
+    <div class="fakeimg" style="height:60px;"></div><br>
+    <div class="fakeimg" style="height:60px;"></div>
+  </div>
+  <div class="main">
+    <h2 style="font-size: 30px;">Reducing plastic waste</h2>
+    <h5></h5>
+    <div class= style="height:200px;"></div>
+	<p style="font-size: 24px;">Plastic waste has become one of the most serious challenges today.
+	The expansion of plastic products has outpaced the capacity to dispose of new waste, 
+	leading to widespread pollution. Addressing plastic waste is a step towards protecting public health</p>
+
+    <p style="font-size: 24px;"> How does plastic waste harm the environment and health?
+
+Plastic waste has far-reaching effects on the environment and health. Plastic debris can remain in the environment for hundreds of years, breaking down into particles that pollute soil, streams, and oceans. Wildlife ingests these microplastics, leading to injury, death, and disruption of food chains. Entanglement and ingestion are common problems for marine species, resulting in suffocation, starvation, and internal damage. Human health is also at risk because microplastics enter the food chain and contaminate the seafood we consume.</p>
+    <p style="font-size: 24px;"> Furthermore, chemicals used in plastic production, such as phthalates and bisphenol A (BPA), can leach into food and beverages through plastic containers, causing hormonal changes, reproductive difficulties, and an increased risk of certain cancers. Additionally, burning plastic waste produces dangerous gases and pollutants, leading to air pollution and respiratory problems. The widespread presence of plastic waste underscores the urgent need for sustainable waste management practices and reduced plastic consumption to protect both the environment and public health. </p>
+    <p style="font-size: 30px;"> Environmental benefits of reducing plastic waste :  </p>
+	<p style="font-size: 24px;"> Mitigating Marine Pollution
+One of the most visible effects of plastic litter is its accumulation in the oceans. It is estimated that over 8 million tons of plastic enter the oceans annually, endangering marine life and ecosystems. This plastic litter can kill aquatic species, either through ingestion or entanglement. By reducing plastic waste, we can significantly decrease the amount of plastic entering marine environments and help preserve marine species and ocean ecosystems. </p>
+	<p style="font-size: 24px;"> Preserving Terrestrial Ecosystems
+Plastic waste significantly impacts both marine and terrestrial ecosystems. Plastic litter in the soil can restrict plant growth, reduce soil fertility, and harm wildlife. Plastic pollution can reduce arable land by contaminating soil and water. It is estimated that 31% of terrestrial plastic waste ultimately ends up in the ocean. Reducing plastic waste helps preserve these ecosystems, allowing animals and plants to thrive in their natural habitats without the negative consequences of plastic pollution. </p>
+	<p style="font-size: 24px;"> Landfill noise has decreased.
+
+Landfills are a typical destination for plastic waste, and their capacity is rapidly diminishing. Plastic takes hundreds to thousands of years to decompose, posing long-term environmental risks. According to the report, reducing plastic waste by 50% could decrease the volume of waste in landfills by approximately 25%. By reducing plastic waste, we can decrease the amount of waste in landfills, save land, and reduce the environmental impact of waste disposal. </p>
+	<p style="font-size: 30px;"> Health benefits of reducing plastic waste :  </p>
+	<p style="font-size: 24px;"> Reduced Chemical Exposure
+Plastic materials often contain toxic chemicals such as bisphenol A (BPA) and phthalates, which can leach into food and beverages from plastic containers. These substances alter endocrine function and have been linked to various health concerns, including reproductive problems, cancer, and metabolic diseases. Reducing plastic waste means using fewer plastic products, thus reducing human exposure to these hazardous chemicals.  </p>
+	<p style="font-size: 24px;"> Promoting Healthier Alternatives
+Reducing plastic waste encourages the adoption of alternative materials, many of which are better for people. For example, using glass, stainless steel, or biodegradable materials for food storage will reduce exposure to hazardous chemicals. Furthermore, reducing single-use plastics can encourage healthier lifestyle choices such as reusable water bottles and shopping bags, which are more durable and safer.  </p>
+	<p style="font-size: 24px;"> Improving Air Quality
+Burning plastic waste releases dangerous pollutants into the atmosphere, such as dioxins, furans, and heavy metals. These pollutants can have serious health consequences, including respiratory problems, cardiovascular disease, and cancer. We can protect public health and improve air quality by reducing plastic waste and supporting alternative waste management practices such as recycling and composting. </p> 
+	<br>
+    <h2></h2>
+    <h5></h5>
+	<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Plastic Pollution Statistics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Plastic Pollution Statistics</h1>
+
+<table class="stats-table">
+    <thead>
+        <tr>
+            <th>Category</th>
+            <th>Amount</th>
+            <th>Unit</th>
+            <th>Year</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Total Plastic Produced</td>
+            <td>400</td>
+            <td>Million Tons</td>
+            <td>2023</td>
+        </tr>
+        <tr>
+            <td>Plastic Entering Oceans</td>
+            <td>11</td>
+            <td>Million Tons</td>
+            <td>2023</td>
+        </tr>
+        <tr>
+            <td>Plastic Recycled</td>
+            <td>9</td>
+            <td>%</td>
+            <td>2023</td>
+        </tr>
+        <tr>
+            <td>Plastic Waste Mismanaged</td>
+            <td>22</td>
+            <td>%</td>
+            <td>2023</td>
+        </tr>
+    </tbody>
+</table>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Us</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+            padding: 20px;
+        }
+        .contact-form {
+            background: white;
+            max-width: 500px;
+            margin: auto;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        h1 {
+            text-align: center;
+            color: #2e7d32;
+        }
+        label {
+            font-weight: bold;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        button {
+            background: #2e7d32;
+            color: white;
+            padding: 10px;
+            border: none;
+            width: 100%;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #1b5e20;
+        }
+    </style>
+</head>
+<body>
+
+<div class="contact-form">
+    <h1>Contact Us</h1>
+
+    <form>
+        <label>Name</label>
+        <input type="text" placeholder="Your name" required>
+
+        <label>Email</label>
+        <input type="email" placeholder="Your email" required>
+
+        <label>Subject</label>
+        <input type="text" placeholder="Subject">
+
+        <label>Message</label>
+        <textarea rows="5" placeholder="Your message" required></textarea>
+
+        <button type="submit">Send Message</button>
+    </form>
+</div>
+
+</body>
+</html>
+
+</body>
+</html>
+	
+    <div class="fakeimg" style="height:200px;"></div>
+    <p></p>
+    <p></p>
+  </div>
+</div>
+
+</body>
+</html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Footer at End</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="page-container">
+        <main class="content">
+            <h1></h1>
+            <p></p>
+        </main>
+		
+        <footer class="footer">
+           Copyright © 2025 My Website | All Rights Reserved
+        </footer>
+    </div>
+
+</body>
+</html>
